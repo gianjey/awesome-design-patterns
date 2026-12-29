@@ -1,4 +1,22 @@
 # Awesome Software and Architectural Design Patterns 
+
+**English** | [Italiano](README.it.md)
+
+## About this repository
+
+This is a fork of [DovAmir/awesome-design-patterns](https://github.com/DovAmir/awesome-design-patterns), a curated list of resources on software and architecture design patterns. The list is by Dov Amir (61 of 85 commits); the fork stops at the upstream commit of 2021-06-08 and adds nothing of its own apart from this section.
+
+The list has about 110 links in 13 sections. Each one points to an article, a book, a catalogue of patterns or a repository of examples:
+
+- **Programming language design patterns** (the largest section, about 40 links): the classic patterns implemented in individual languages and frameworks, among them C#, C++, Go, Java, JavaScript, PHP, Python, Ruby, Rust, Scala and Swift.
+- **Architecture**: general architecture, cloud architecture, serverless architecture, microservices and distributed systems.
+- **Specific fields**: internet of things, big data, databases and storage, DevOps and containers, mobile, front-end development, security.
+- **Other awesome lists**.
+
+Besides `README.md` the repository contains `contributing.md` and `_config.yml`, which sets the Jekyll theme (`jekyll-theme-architect`) used to publish the list as a GitHub Pages site. There is no license file: the License section at the end of the README dedicates the work to the public domain (CC0).
+
+---
+
 <br>
 
 <img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" /> <a href="https://gitter.im/awesome-design-patterns/Lobby"><img src="https://badges.gitter.im/awesome-design-patterns/Lobby.svg" alt="awesome"></a> <a href="http://awesome.re"><img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="awesome"></a> 

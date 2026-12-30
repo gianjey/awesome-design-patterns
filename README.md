@@ -15,6 +15,10 @@ The list has about 110 links in 13 sections. Each one points to an article, a bo
 
 Besides `README.md` the repository contains `contributing.md` and `_config.yml`, which sets the Jekyll theme (`jekyll-theme-architect`) used to publish the list as a GitHub Pages site. There is no license file: the License section at the end of the README dedicates the work to the public domain (CC0).
 
+### Link check
+
+All the links in the Markdown files of this repository were tested automatically on 30 December 2026: 117 distinct addresses, of which 97 answered correctly, 5 no longer answered (page not found or domain that no longer exists, tested twice) and 15 could not be verified automatically (the site refuses automated requests, asks for a login or did not answer). For 1 of the links that no longer answered the new address of the same resource was found, checked and put in place of the old one, with the note "link updated on 30 December 2026". The other 4 are marked in the text, right after the link, as no longer valid, with the date and, where one exists, a link to the copy kept by the Internet Archive (4 of 4). Nothing was removed and the other links were left as they are. Two entries of the table of contents that pointed to non-existing anchors were corrected.
+
 ---
 
 <br>
@@ -39,12 +43,12 @@ Besides `README.md` the repository contains `contributing.md` and `_config.yml`,
 - [Micro services & Distributed Systems](#micro-services--distributed-systems)
 - [Internet of things](#internet-of-things)
 - [Big Data](#big-data)
-- [Databases and storage](#databases)
-- [Docker and DevOps](#docker-and-devops)
+- [Databases and storage](#databases-and-storage)
+- [Docker and DevOps](#devops--containers)
 - [Mobile](#mobile)
 - [Front End Development](#front-end-development)
 - [Security](#security)
-- [Books](#books)
+- Books
 
 <br>
 
@@ -146,7 +150,7 @@ Besides `README.md` the repository contains `contributing.md` and `_config.yml`,
 - [microservices-anti patterns](https://www.oreilly.com/ideas/microservices-antipatterns-and-pitfalls) - Microservices antipatterns and pitfalls.
 - [12factor](https://12factor.net) - The twelve-factor methodology.
 - [microservices-sync-vs-async](https://dzone.com/articles/patterns-for-microservices-sync-vs-async) - Microservices patterns, synchronous and asynchronous.
-- [message-queues](http://tech.forter.com/comparing-message-queue-architectures-on-aws) - Comparing-message-queue-architectures.
+- [message-queues](http://tech.forter.com/comparing-message-queue-architectures-on-aws) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20221208103149/https://tech.forter.com/comparing-message-queue-architectures-on-aws/))_ - Comparing-message-queue-architectures.
 - [enterprise Integration Patterns](http://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html) - Patterns and Best Practices for Enterprise Integration.
 - [martinfowler](https://martinfowler.com/articles/patterns-of-distributed-systems/) - Patterns of Distributed Systems.
 
@@ -173,8 +177,8 @@ Besides `README.md` the repository contains `contributing.md` and `_config.yml`,
 	- [mongodb](https://dzone.com/articles/mongodb-design-patterns) - Mongodb design patterns.
 	- [MongoDB Applied Design Patterns](http://shop.oreilly.com/product/0636920027041.do)
 	- [DynamoDB design patterns](https://amazon-dynamodb-labs.com/design-patterns.html)- Advnaced design patterns for Amazon DynamoDB
-	- [Redis design patterns](https://redislabs.com/redis-best-practices/introduction/)
-	- [Redis applied design patterns](https://redislabs.com/redis-best-practices/introduction/) - Redis Applied Design Patterns book
+	- [Redis design patterns](https://redislabs.com/redis-best-practices/introduction/) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20210802130622/https://redislabs.com/redis-best-practices/introduction/))_
+	- [Redis applied design patterns](https://redislabs.com/redis-best-practices/introduction/) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20210802130622/https://redislabs.com/redis-best-practices/introduction/))_ - Redis Applied Design Patterns book
 - Storage
 	- [storage patterns](https://aws.amazon.com/blogs/storage/comparing-your-on-premises-storage-patterns-with-aws-storage-services/)- Comparing your on-premises storage patterns with AWS Storage services
 	- [S3 Design Patterns](https://d1.awsstatic.com/whitepapers/AmazonS3BestPractices.pdf) - Best Practices Design Patterns: Optimizing Amazon S3 Performance
@@ -185,9 +189,9 @@ Besides `README.md` the repository contains `contributing.md` and `_config.yml`,
 - [container-design-patterns](https://vitalflux.com/container-design-patterns-kubernetes-pods-design) - Container Design Patterns for Kubernetes Pods Design.
 - [best-practices-for-shell-scripts](https://stackoverflow.com/questions/78497/design-patterns-or-best-practices-for-shell-scripts) - Best practices for shell scripts.
 - [kubernetes patterns](https://github.com/ro14nd-talks/kubernetes-patterns) - Presentation around the book kubernetes paterns.
-- [kubernetes patterns book](https://k8spatterns.io/)
+- [kubernetes patterns book](https://k8spatterns.com/) _(link updated on 30 December 2026)_
 - [cdk patterns](https://cdkpatterns.com/) - cdk patterns.
-- [CDK Construct Catalog](https://awscdk.io/) - CDK construct catalog.
+- [CDK Construct Catalog](https://awscdk.io/) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20200929034659/https://awscdk.io/))_ - CDK construct catalog.
  
 
 ## Mobile
@@ -195,7 +199,7 @@ Besides `README.md` the repository contains `contributing.md` and `_config.yml`,
 	- [ios-architecture-patterns](https://medium.com/ios-os-x-development/ios-architecture-patterns-ecba4c38de52)
 - Android
 	- [design-patterns-for-android](https://www.raywenderlich.com/109843/common-design-patterns-for-android) -  Common Design Patterns for Android. 
-	- [mvc-mvp-and-mvvm](https://academy.realm.io/posts/eric-maxwell-mvc-mvp-and-mvvm-on-android) -  The MVC, MVP, and MVVM Smackdown. 
+	- [mvc-mvp-and-mvvm](https://academy.realm.io/posts/eric-maxwell-mvc-mvp-and-mvvm-on-android) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20240618124426/https://academy.realm.io/posts/eric-maxwell-mvc-mvp-and-mvvm-on-android/))_ -  The MVC, MVP, and MVVM Smackdown. 
 	
 	
 ## Front-End Development
